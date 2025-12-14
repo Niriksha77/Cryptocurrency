@@ -1,0 +1,17 @@
+.crypto-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 20px;
+  color: #ffffff;
+  font-family: Roboto;
+}
+
+.coin-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.coin-logo {
+  width: 24px;
+}

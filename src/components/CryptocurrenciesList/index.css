@@ -1,0 +1,27 @@
+/* Write your CSS code here */
+.list-container {
+  border: 2px solid #00e7ff;
+  width: 100%;
+  max-width: 800px;
+  margin-top: 20px;
+}
+
+.list-header {
+  background-color: #092e33;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 20px;
+  font-family: Roboto;
+}
+
+.values {
+  display: flex;
+  gap: 40px;
+}
+
+.crypto-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
